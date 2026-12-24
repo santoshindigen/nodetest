@@ -611,5 +611,860 @@
     "businessRulePublished": null,
     "hasUnpublishedBusinessRules": false,
     "buisnessRuleSaved": null
-  }
+  },
+      {
+        "moduleId": "59c9e905-f1f5-48a1-b34b-778adb5ba256",
+        "moduleName": "Module40",
+        "moduleDamId": "V3Q000000014024",
+        "moduleDamName": "CM-002231",
+        "nextUniqueModuleCode": "BI_Module_529",
+        "source": "PromoMats",
+        "eDetailSourceDocNum": null,
+        "eDetailDocUrl": null,
+        "productName": "Biktarvy",
+        "productDamId": "00P000000000H01",
+        "countryName": "Spain",
+        "countryDamId": "spain",
+        "topicDamId": "V6G000000001007",
+        "topicName": "Customer Experience",
+        "subtopicDamId": null,
+        "subtopicName": null,
+        "languageDamId": "V5B000000001026",
+        "languageName": "Spanish",
+        "therapeuticAreaDamId": "V1L000000001010",
+        "therapeuticAreaName": "Cell Therapy",
+        "audienceDamId": "V3T000000001001",
+        "audienceName": "Consumer",
+        "usageGuidelines": null,
+        "brandStyleGuidelines": "",
+        "communicationObjectives": "Highlight the consequences of suboptimal adherence and strategies to mitigate it.",
+        "creativeAgencyName": "21GRAMS",
+        "creativeAgencyDamId": "V3A000000001002",
+        "contentToneName": null,
+        "contentToneDamId": null,
+        "mlrStatus": "Available for Use",
+        "createdByName": "Revanth Yadav",
+        "moduleDamUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#object/content_module__v/V3Q000000014024",
+        "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/ca54caa5-9404-464f-bddb-2c53447e1998/10054_1_0.png",
+        "componentThumbnailUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components-thumbnails/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/ca54caa5-9404-464f-bddb-2c53447e1998/10054_1_0.png",
+        "approvedDateTime": "2026-05-15T05:14:17.000+0000",
+        "createdDateTime": "2026-05-13T10:27:42.000+0000",
+        "editedByName": "Revanth Yadav",
+        "editedDateTime": "2026-05-15T05:14:21.000+0000",
+        "strategicObjectives": [],
+        "segments": [
+            {
+                "segmentDamId": "esbvyexpertise_driven_caregivers__c",
+                "segmentName": "ES-BVY-Expertise Driven: Caregivers"
+            },
+            {
+                "segmentDamId": "esbvyguidance_driven_caregivers__c",
+                "segmentName": "ES-BVY-Guidance Driven: Caregivers"
+            },
+            {
+                "segmentDamId": "esbvyexpertise_driven_agents_of_chang__c",
+                "segmentName": "ES-BVY-Expertise Driven: Agents of Change"
+            }
+        ],
+        "indications": [],
+        "claims": [
+            {
+                "claimName": "CL-005883",
+                "claimDamId": "V1X00000000D156",
+                "claimId": "371b39fe-7fbb-4673-b43b-f62c200b159f",
+                "matchText": "> 17% de PVIH que practican chemsex REPORTAN OLVIDOS DE DOSIS",
+                "topicDamId": "V6G000000001009",
+                "topicName": "Disease",
+                "subtopicName": "Epidemiology",
+                "subtopicDamId": "V6F000000001036",
+                "mustUse": true,
+                "footnotes": "El objetivo de este estudio fue conocer la incidencia del chemsex entre los GBHSH en España. La muestra final estuvo formada por 564 personas entre 18 y 70 años. Para determinar el grado de adherencia manifestada por los participantes se les preguntó si habían tenido dos o más olvidos en la toma del tratamiento antirretroviral en las últimas cuatro semanas. Un 17,9% señalaron haber olvidado tomar el tratamiento, o no recordar haber tenido olvidos en la toma de la medicación (2,9%).",
+                "abbreviation": "PVIH: personas con VIH",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "569e8247-2c0e-48a0-82ce-b76f1243ba1f",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10050/1/0",
+                        "documentName": "Íncera D, et al. Aproximación al chemsex 2021: encuesta sobre hábitos sexuales y consumo de drogas en España entre hombres GBHSH. Madrid: Apoyo Positivo e Imagina\nMás; 2022"
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-005886",
+                "claimDamId": "V1X00000000F063",
+                "claimId": "a5e68d69-1118-47cd-924b-2ea7e3295746",
+                "matchText": "En pacientes que practican chemsex el seguimiento de la consulta VIH es más irregular",
+                "topicDamId": "V6G000000001005",
+                "topicName": "Treatment",
+                "subtopicName": "Unmet Need",
+                "subtopicDamId": "V6F000000001028",
+                "mustUse": false,
+                "abbreviation": "VIH: virus de inmunodeficiencia humana",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "2305a189-4a2a-4a07-8f03-7b7712bf330d",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10049/1/0",
+                        "documentName": "Documento técnico sobre abordaje del fenómeno del chemsex. Secretaría del Plan Nacional sobre el Sida.\nMinisterio de Sanidad. 2020. Disponible en: https://www.sanidad.gob.es/ca/ciudadanos/enfLesiones/enfTransmisibles/sida/chemSex/docs/DocumentoDEF.pdf."
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-005864",
+                "claimDamId": "V1X00000000D144",
+                "claimId": "c661af4f-408f-4bc1-8f65-4e9fde79ba45",
+                "matchText": "Adherencia subóptima se asocia con:\nNo supresión virológica (OR: 2,24; IC 95%: 1,66-3,02)\nResistencia emergente al tratamiento\nx2 Prevalencia de rebote virológico",
+                "topicDamId": "V6G000000001005",
+                "topicName": "Treatment",
+                "subtopicName": "Unmet Need",
+                "subtopicDamId": "V6F000000001028",
+                "mustUse": true,
+                "footnotes": "The Medical Monitoring Project: encuesta anual transversal sobre las experiencias y necesidades de adultos con diagnóstico de VIH, seleccionados a partir del Sistema Nacional de Vigilancia del VIH.;La tasa de prevalencia ajustada en pacientes con adherencia <100% fue de 2,14 (IC 95%: 1,80-2,55) vs, pacientes con adherencia de un 100% (aPR = 1,88, IC 95%: 1,58-2,23; p<0,001).;La adherencia subóptima se definió como un informe de ≥1 razón por la que faltó al tratamiento antirretroviral ≥5 veces en el último mes.,La no supresión virológica fue autoinformada.,OR: odds ratio,Datos de encuestas de adultos VIH+ confirmados en tratamiento antirretroviral en 25 países durante 2019 (EE. UU. [n = 400], Sudáfrica [n = 179], Rusia [n = 150], Reino Unido [n = 123], Australia [n = 120], Canadá [n = 120], Francia [n = 120], Alemania [n = 120], Italia [n = 120], España [n = 120], Japón [n = 75], México [n = 63], Portugal [n =60], Brasil [n=58], Suiza [n=55], Taiwán [n=55], Países Bajos [n=51], Argentina [n=50], Austria [n=50], Bélgica [n=50], Chile [n=50], China [n=50], Irlanda [n=50], Polonia [n=50] y Corea del Sur [n=50]).",
+                "abbreviation": "IC: intervalo de confianza",
+                "mlrStatus": "In Match Text Variation Update",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "6f0aa2dd-13e3-4ff5-870f-b0aaff3ada3b",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10045/1/0",
+                        "documentName": "de Los Rios P, et al. Prevalence, determinants, and impact of suboptimal adherence to HIV medication in 25 countries. Prev Med. 2020 Oct;139:106182. doi: 10.1016/j.\nypmed.2020.106182"
+                    },
+                    {
+                        "id": "a1edbd26-cf98-4b0a-8b1e-2a81a629c639",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10047/1/0",
+                        "documentName": "Carr A, et al. HIV drug resistance in the era of contemporary antiretroviral therapy: A clinical perspective. Antivir Ther. 2023 Oct;28(5):13596535231201162.\ndoi: 10.1177/13596535231201162."
+                    },
+                    {
+                        "id": "bd6a48d7-70e7-42d2-8685-3639d88ac2e7",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10048/1/0",
+                        "documentName": "Craw, JA, et al. Viral Rebound Among Persons With Diagnosed HIV Who Achieved Viral Suppression, United States J Acquir Immune Defic Syndr.\n2020 June 01; 84(2): 133–140, doi:10.1097/QAI.0000000000002321."
+                    },
+                    {
+                        "id": "fb2f079f-5d56-480f-9c89-828147c911d6",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10046/1/0",
+                        "documentName": "Gardner EM, et al. Antiretroviral medication adherence and the development of class-specific antiretroviral resistance. AIDS. 2009 Jun 1;23(9):1035-46. doi: 10.1097/\nQAD.0b013e32832ba8ec."
+                    }
+                ],
+                "relatedClaims": []
+            }
+        ],
+        "reusableTexts": [
+            {
+                "reusableTextId": "747d39c7-ad72-405d-8229-0630b5af9d5c",
+                "reusableTextName": "RT-002965",
+                "reusableTextDamId": "V1X00000000D153",
+                "topicName": "Customer Experience",
+                "topicDamId": "V6G000000001007",
+                "mustUse": true,
+                "matchText": "¿Tienes algún paciente en tu consulta con estas características que sospeches QUE NO TE CUENTA TODO?",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": []
+            },
+            {
+                "reusableTextId": "30c4eb3c-ec87-413a-a1e4-0e97744dc5fb",
+                "reusableTextName": "RT-002966",
+                "reusableTextDamId": "V1X00000000F064",
+                "topicName": "Treatment",
+                "topicDamId": "V6G000000001005",
+                "subtopicName": "Unmet Need",
+                "subtopicDamId": "V6F000000001028",
+                "mustUse": true,
+                "matchText": "¿CÓMO PODRÍAN INFLUIR LAS INCERTIDUMBRES en estos pacientes tratados con DTG/3TC?",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": []
+            },
+            {
+                "reusableTextId": "1ff6561a-f521-4dad-bda3-80a4af2f0381",
+                "reusableTextName": "RT-002967",
+                "reusableTextDamId": "V1X00000000D163",
+                "topicName": "Treatment",
+                "topicDamId": "V6G000000001005",
+                "subtopicName": "Unmet Need",
+                "subtopicDamId": "V6F000000001028",
+                "mustUse": true,
+                "matchText": "¿Será adherente al TAR/consulta?",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": []
+            },
+            {
+                "reusableTextId": "56726f57-2463-40d6-9430-06f54b35a5f1",
+                "reusableTextName": "RT-002968",
+                "reusableTextDamId": "V1X00000000D164",
+                "topicName": "Treatment",
+                "topicDamId": "V6G000000001005",
+                "subtopicName": "Unmet Need",
+                "subtopicDamId": "V6F000000001028",
+                "mustUse": true,
+                "matchText": "¿Sus problemas de la esfera emocional se podrán agravar?",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": []
+            },
+            {
+                "reusableTextId": "5e95d94d-1db2-4e99-b7b7-2075aa3f1d42",
+                "reusableTextName": "RT-002969",
+                "reusableTextDamId": "V1X00000000D165",
+                "topicName": "Treatment",
+                "topicDamId": "V6G000000001005",
+                "subtopicName": "Unmet Need",
+                "subtopicDamId": "V6F000000001028",
+                "mustUse": false,
+                "matchText": "¿Estará bien protegido frente al VHB?",
+                "mlrStatus": "Expired",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": []
+            }
+        ],
+        "components": [
+            {
+                "componentId": "ca54caa5-9404-464f-bddb-2c53447e1998",
+                "componentDocNumber": "COMP-0545",
+                "componentDamId": "10054_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/ca54caa5-9404-464f-bddb-2c53447e1998/10054_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Siente soledad",
+                "title": "Siente soledad\ny vulnerabilidad",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "00faf554-9472-417c-b094-58486ea88803",
+                "componentDocNumber": "COMP-0546",
+                "componentDamId": "9992_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/00faf554-9472-417c-b094-58486ea88803/9992_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Aparecen",
+                "title": "Aparecen\nocasionalmente ITS",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "54e20db4-ab4f-48ae-b39c-c565a22fc338",
+                "componentDocNumber": "COMP-0547",
+                "componentDamId": "9993_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/54e20db4-ab4f-48ae-b39c-c565a22fc338/9993_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "HSH y sexualmente",
+                "title": "HSH y sexualmente\nactivo",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "b3077881-d93f-4e6e-bade-d5ab26deaa5b",
+                "componentDocNumber": "COMP-0548",
+                "componentDamId": "9994_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/b3077881-d93f-4e6e-bade-d5ab26deaa5b/9994_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Utiliza aplicaciones",
+                "title": "Utiliza aplicaciones\nde citas",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "47c3e0d9-39ff-4207-be4c-0bdaf587ecc0",
+                "componentDocNumber": "COMP-0549",
+                "componentDamId": "9995_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/47c3e0d9-39ff-4207-be4c-0bdaf587ecc0/9995_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Fallo ocasional a",
+                "title": "Fallo ocasional a\nlas revisiones",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "a8a9613b-bd69-47e4-be20-fd1d1038190c",
+                "componentDocNumber": "COMP-0550",
+                "componentDamId": "9996_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/a8a9613b-bd69-47e4-be20-fd1d1038190c/9996_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Posibles ingresos por",
+                "title": "Posibles ingresos por\ninteracciones con drogas\nempleadas en el chemsex",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "a91338d5-869f-4d54-bf2e-fd531d82be27",
+                "componentDocNumber": "COMP-0553",
+                "componentDamId": "10060_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/a91338d5-869f-4d54-bf2e-fd531d82be27/10060_1_0.png",
+                "subType": "Image",
+                "classification": "Icon",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Escudo",
+                "title": "Resistencia emergente\nal tratamiento3,4",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "3d79a5c3-8de6-4c2f-972e-62388a61d891",
+                "componentDocNumber": "COMP-0551",
+                "componentDamId": "9997_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/3d79a5c3-8de6-4c2f-972e-62388a61d891/9997_1_0.png",
+                "subType": "Image",
+                "classification": "Illustration",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Doctor pg 9",
+                "title": "Doctor",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "1771042a-34fc-4b91-b3fd-5db4255648ed",
+                "componentDocNumber": "COMP-0561",
+                "componentDamId": "10066_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/1771042a-34fc-4b91-b3fd-5db4255648ed/10066_1_0.png",
+                "subType": "Image",
+                "classification": "Icon",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Icon of Viruses",
+                "title": "No supresión virológica",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            },
+            {
+                "componentId": "f7ec7313-4345-4b9c-8bd4-ab721c5b4900",
+                "componentDocNumber": "COMP-0555",
+                "componentDamId": "10062_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/e17afca4-51ca-4d2a-ac13-ee1e5cc796ff/f7ec7313-4345-4b9c-8bd4-ab721c5b4900/10062_1_0.png",
+                "subType": "Image",
+                "classification": "Icon",
+                "topicDamId": "V6G000000001008",
+                "topicName": "General Asset",
+                "componentName": "Numero",
+                "title": "Prevalencia de rebote\nvirológico",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [],
+                "relatedReusableTexts": []
+            }
+        ],
+        "businessRules": [],
+        "cmsdDocId": "19023",
+        "cmsdMajorV": null,
+        "cmsdMinorV": null,
+        "cmsdDocUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/19023",
+        "logos": [
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/modulePreviewArrow.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/mustUseGreenDot.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/mustUseRedDot.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/final-status.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/statusDraft.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/statusApproved.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/Intermediate.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/infoIcon.svg"
+        ],
+        "sourceModuleDamName": null,
+        "sourceModuleMlrStatus": null,
+        "sourceModuleDamUrl": null,
+        "sourceModuleId": null,
+        "moduleDraftElementIncluded": null,
+        "businessRulePublished": null,
+        "hasUnpublishedBusinessRules": false,
+        "buisnessRuleSaved": null
+    },
+    {
+        "moduleId": "c41d1209-c274-497d-9be7-5508e6e9daf1",
+        "moduleName": "Module12",
+        "moduleDamId": "V3Q000000014009",
+        "moduleDamName": "CM-002203",
+        "nextUniqueModuleCode": "BI_Module_501",
+        "source": "PromoMats",
+        "eDetailSourceDocNum": null,
+        "eDetailDocUrl": null,
+        "productName": "Biktarvy",
+        "productDamId": "00P000000000H01",
+        "countryName": "Spain",
+        "countryDamId": "spain",
+        "topicDamId": "V6G000000001007",
+        "topicName": "Customer Experience",
+        "subtopicDamId": null,
+        "subtopicName": null,
+        "languageDamId": "V5B000000001026",
+        "languageName": "Spanish",
+        "therapeuticAreaDamId": "V1L000000001010",
+        "therapeuticAreaName": "Cell Therapy",
+        "audienceDamId": "V3T000000001001",
+        "audienceName": "Consumer",
+        "usageGuidelines": null,
+        "brandStyleGuidelines": "",
+        "communicationObjectives": "Address socioeconomic and emotional factors influencing HIV treatment outcomes.",
+        "creativeAgencyName": "21GRAMS",
+        "creativeAgencyDamId": "V3A000000001002",
+        "contentToneName": null,
+        "contentToneDamId": null,
+        "mlrStatus": "Available for Use",
+        "createdByName": "Revanth Yadav",
+        "moduleDamUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#object/content_module__v/V3Q000000014009",
+        "componentUrl": null,
+        "componentThumbnailUrl": null,
+        "approvedDateTime": "2026-05-14T10:21:25.000+0000",
+        "createdDateTime": "2026-05-13T07:38:16.000+0000",
+        "editedByName": "Revanth Yadav",
+        "editedDateTime": "2026-05-14T10:21:28.000+0000",
+        "strategicObjectives": [],
+        "segments": [
+            {
+                "segmentDamId": "esbvyexpertise_driven_agents_of_chang__c",
+                "segmentName": "ES-BVY-Expertise Driven: Agents of Change"
+            },
+            {
+                "segmentDamId": "esbvyexpertise_driven_caregivers__c",
+                "segmentName": "ES-BVY-Expertise Driven: Caregivers"
+            },
+            {
+                "segmentDamId": "esbvyguidance_driven_caregivers__c",
+                "segmentName": "ES-BVY-Guidance Driven: Caregivers"
+            }
+        ],
+        "indications": [],
+        "claims": [
+            {
+                "claimName": "CL-005519",
+                "claimDamId": "V1X00000000C136",
+                "claimId": "f3788353-a5a3-47fe-9ce0-948c799e30b0",
+                "matchText": "La adherencia subóptima se asocia con una no supresión virológica (OR: 2,24; IC 95%: 1,66–3,02)",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": true,
+                "footnotes": "\"La adherencia subóptima se definió como un informe de ≥1 razón por la que faltó al tratamiento antirretroviral ≥5 veces en el último mes.\nDatos de encuestas de adultos VIH+ confirmados en tratamiento antirretroviral en 25 países durante 2019 (EE. UU. [n = 400], Sudáfrica [n = 179], Rusia [n = 150], Reino Unido [n = 123], Australia [n = 120], Canadá [n = 120], Francia [n = 120], Alemania [n = 120], Italia [n = 120], España [n = 120], Japón [n = 75], México [n = 63], Portugal [n = 60], Brasil [n=58], Suiza [n=55], Taiwán [n=55], Países Bajos [n=51], Argentina [n=50], Austria [n=50], Bélgica [n=50], Chile [n=50], China [n=50], Irlanda [n=50], Polonia [n=50] y Corea del Sur [n=50]); La no supresión virológica fue autoinformada.\"",
+                "abbreviation": "IC: intervalo de confianza; OR: odds ratio; VIH: virus de inmunodeficiencia humana.",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "2L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "01461220-c724-4505-b608-2ac754b53e04",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/8854/1/0",
+                        "documentName": "de Los Rios P, et al. Prevalence, determinants, and impact of suboptimal adherence to HIV medication in 25 countries. Prev Med. 2020 Oct;139:106182. doi: 10.1016/j.ypmed.2020.106182."
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-005521",
+                "claimDamId": "V1X00000000B131",
+                "claimId": "868c96d1-5a59-4da1-a21c-85040b8fefb8",
+                "matchText": "La adherencia subóptima se asocia con resistencia emergente al tratamiento",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "3L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "5fe37189-e56a-4446-a663-e414cbca4393",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/8754/1/0",
+                        "documentName": "Carr A, et al. HIV drug resistance in the era of contemporary antiretroviral therapy: A clinical perspective. Antivir Ther. 2023 Oct;28(5):1-15. doi: 10.1177/13596535231201162."
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-006160",
+                "claimDamId": "V1X00000000M013",
+                "claimId": "c9121bd8-a7e3-4026-baff-fdf19ceb6bb7",
+                "matchText": "0 Resistencias en pacientes con alta CV y bajo recuento de CD4",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": true,
+                "footnotes": "ARN del VIH-1 basal >100.000 c/mL y recuento de CD4 <200 células/uL.",
+                "abbreviation": "CD4: cluster de diferenciación 4; CV: carga viral",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "3L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "47756188-a3f4-46d3-9a17-f9b38e63fb85",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/9611/1/0",
+                        "documentName": "Ramgopal MN, et al. Efficacy,\nsafety, and tolerability of switching to long-acting cabotegravir plus rilpivirine versus continuing fixed-dose bictegravir, emtricitabine, and tenofovir alafenamide in virologically\nsuppressed adults with HIV, 12-month results (SOLAR): a randomised, open-label, phase 3b, non-inferiority trial. Lancet HIV. 2023 Sep;10(9):e566-e577. doi: 10.1016/S2352-\n3018(23)00136-4."
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-006161",
+                "claimDamId": "V1X00000000M014",
+                "claimId": "e49dc008-ac54-4763-ba1a-25c91df3a0c0",
+                "matchText": "0 Resistencias en pacientes coinfectados con VHB",
+                "topicDamId": "V6G000000001009",
+                "topicName": "Disease",
+                "mustUse": true,
+                "footnotes": "Coinfección por VHB/VIH",
+                "abbreviation": "VHB: virus de la hepatitis B.",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "3L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "b6e81da0-c189-477a-b571-f3a8bdfd92a4",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/8992/1/0",
+                        "documentName": "Avihingsanon A, et al. Week-96 Results of ALLIANCE, a Phase 3, Randomized, Double-Blinde Study Comparing B/F/TAF versus DTG + F/TDF in Treatment-Naive People\nWith Both HIV-1 and Hepatitis B, Poster LBEPB13 Presentado en el Congreso IAS 2023. 23-26 julio. Brisbane, Australia"
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-006163",
+                "claimDamId": "V1X00000000M015",
+                "claimId": "7793c38f-2622-4784-814c-c1d267834fd7",
+                "matchText": "0 Resistencias en pacientes naïve",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "2L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "409ebdd7-2683-4e08-bac2-6f62fd947768",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/8990/1/0",
+                        "documentName": "Ficha tecnica Biktarvy®. Disponible en: https://ftgileadspain.com/filesRepositorio/3/Biktarvy_FT_publicidad.pdf"
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-006164",
+                "claimDamId": "V1X00000000L016",
+                "claimId": "ee4eb5c8-bde6-4d1b-8be9-c7d4ebf96f80",
+                "matchText": "0 Resistencias en pacientes virológicamente suprimidos",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "2L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "76727927-978d-4dce-9bf3-dbe4f45045e5",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/8857/1/0",
+                        "documentName": "Daar E, et al. Efficacy and safety of switching to fixed-dose bictegravir, emtricitabine, and tenofovir alafenamide from boosted protease inhibitor-based regimens in virologically suppressed adults with HIV-1: 48 week results of a randomised, open-label, multicentre, phase 3, noninferiority trial. Lancet HIV. 2018; 5(7): e347–e356. doi: 10.1016/S2352-3018(18)30091-2.\nBrar I, et al. 1028. Long-term Follow-up After a Switch to Bictegravir, Emtracitabine, Tenofovir Alafenamide from Dolutegravir, Abacavir, Lamivudine. Open Forum Infect Dis. 2020 Dec 31;7(Suppl 1):S543â€“4. doi: 10.1093/ofid/ofaa439.1214.\nBrar I, et al. Long-term Follow-up After a Switch to Bictegravir, Emtricitabine, and Tenofovir Alafenamide From Dolutegravir, Abacavir, and Lamivudine. Presented at 18Âº Encontro Nacional de AtualizaÃ§Ã£o em Infeciologia, Porto 27-29 SET 2023. Poster P-070.\nFicha tecnica Biktarvy®. Disponible en: https://ftgileadspain.com/\nfilesRepositorio/3/Biktarvy_FT_publicidad.pdf."
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-006165",
+                "claimDamId": "V1X00000000M016",
+                "claimId": "725a54ca-9d4e-4531-91cf-f5e6996fc818",
+                "matchText": "0 Resistencias en pacientes de distintos grupos étnicos",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "2L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "a126d3cb-265f-45fe-8b49-9870c9a57fc7",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/9043/1/0",
+                        "documentName": "Orkin C, et al. Outcomes After Switching From 144 Weeks of Blinded\nDTG/ABC/3TC or DTG+F/TAF to 96 Weeks of Open-label B/F/TAF. Poster P088 presentado en el HIV Glasgow 2022. 23-26 de octubre de 2022. Glasgow, UK"
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-006166",
+                "claimDamId": "V1X00000000M017",
+                "claimId": "5abb9feb-db7f-4e5f-9f59-a41bc4a12f73",
+                "matchText": "0 Resistencias en pacientes ≥65 años",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "2L LBCL",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "adff8af3-acff-4402-9165-50813ea02139",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/12109/1/0",
+                        "documentName": "Fuster-RuizdeApodaca MJ, et al. Why we need to re-define long-term success for people living with HIV. HIV Med. 2023 Mar;24 Suppl 2:3-7. doi: 10.1111/hiv.13461."
+                    }
+                ],
+                "relatedClaims": []
+            }
+        ],
+        "reusableTexts": [],
+        "components": [],
+        "businessRules": [],
+        "cmsdDocId": "18933",
+        "cmsdMajorV": null,
+        "cmsdMinorV": null,
+        "cmsdDocUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/18933",
+        "logos": [
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/modulePreviewArrow.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/mustUseGreenDot.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/mustUseRedDot.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/final-status.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/statusDraft.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/statusApproved.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/Intermediate.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/infoIcon.svg"
+        ],
+        "sourceModuleDamName": null,
+        "sourceModuleMlrStatus": null,
+        "sourceModuleDamUrl": null,
+        "sourceModuleId": null,
+        "moduleDraftElementIncluded": null,
+        "businessRulePublished": null,
+        "hasUnpublishedBusinessRules": false,
+        "buisnessRuleSaved": null
+    },
+    {
+        "moduleId": "838b6206-60e0-4d05-a516-b444b0767057",
+        "moduleName": "Module37",
+        "moduleDamId": "V3Q000000013019",
+        "moduleDamName": "CM-002228",
+        "nextUniqueModuleCode": "BI_Module_526",
+        "source": "PromoMats",
+        "eDetailSourceDocNum": null,
+        "eDetailDocUrl": null,
+        "productName": "Biktarvy",
+        "productDamId": "00P000000000H01",
+        "countryName": "Spain",
+        "countryDamId": "spain",
+        "topicDamId": "V6G000000001007",
+        "topicName": "Customer Experience",
+        "subtopicDamId": null,
+        "subtopicName": null,
+        "languageDamId": "V5B000000001026",
+        "languageName": "Spanish",
+        "therapeuticAreaDamId": "V1L000000001010",
+        "therapeuticAreaName": "Cell Therapy",
+        "audienceDamId": "V3T000000001001",
+        "audienceName": "Consumer",
+        "usageGuidelines": null,
+        "brandStyleGuidelines": "",
+        "communicationObjectives": "Reinforce Biktarvy’s low resistance profile and long-term durability.",
+        "creativeAgencyName": "21GRAMS",
+        "creativeAgencyDamId": "V3A000000001002",
+        "contentToneName": null,
+        "contentToneDamId": null,
+        "mlrStatus": "Available for Use",
+        "createdByName": "Revanth Yadav",
+        "moduleDamUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#object/content_module__v/V3Q000000013019",
+        "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/23dca590-e7be-45b6-98c6-e5796507d168/dbc4993a-0c4c-41fb-be9c-2e169dca6f70/9962_1_0.jpeg",
+        "componentThumbnailUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components-thumbnails/23dca590-e7be-45b6-98c6-e5796507d168/dbc4993a-0c4c-41fb-be9c-2e169dca6f70/9962_1_0.jpeg",
+        "approvedDateTime": "2026-05-15T04:55:21.000+0000",
+        "createdDateTime": "2026-05-13T10:16:39.000+0000",
+        "editedByName": "Revanth Yadav",
+        "editedDateTime": "2026-05-15T04:55:24.000+0000",
+        "strategicObjectives": [],
+        "segments": [
+            {
+                "segmentDamId": "esbvyexpertise_driven_agents_of_chang__c",
+                "segmentName": "ES-BVY-Expertise Driven: Agents of Change"
+            }
+        ],
+        "indications": [],
+        "claims": [
+            {
+                "claimName": "CL-005843",
+                "claimDamId": "V1X00000000D125",
+                "claimId": "36939229-664b-4e86-b731-41048e787b7a",
+                "matchText": "BIKTARVY® fue más eficaz que los regímenes basados en DTG para alcanzar y mantener la supresión virológica en PVIH con adherencia subóptima (<85%)",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "subtopicName": "Broad Applicability",
+                "subtopicDamId": "V6F000000001007",
+                "mustUse": true,
+                "footnotes": "Análisis retrospectivo de la adherencia al tratamiento en 5 ensayos clínicos y su efecto sobre los resultados virológicos, que incluye un total de 2.622 PVIH naïve y virológicamente suprimidos (1.306 con BIKTARVY®  y 1.316 con DTG + 2 NRTIs).",
+                "abbreviation": "DTG: dolutegravir; PVIH: personas con VIH",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "fdba3c21-34f2-4223-bfb4-ad3b5ce6a81f",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10022/1/0",
+                        "documentName": "Andreatta K, et al. Efficacy of Bictegravir/Emtricitabine/Tenofovir Alafenamide (B/F/TAF) Versus Dolutegravir (DTG)-Based 3-Drug Regimens in Adults With HIV Who Have Suboptimal Antiretroviral\nAdherence. Póster 1613189 presentado en el IDWeek 2023. 11-15 octubre. Boston, EEUU"
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-005846",
+                "claimDamId": "V1X00000000D128",
+                "claimId": "dd8080b7-44cd-4f2b-8608-3d1c087f82b6",
+                "matchText": "Supresión virológica en participantes con baja adherencia (<85%)",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "subtopicName": "Broad Applicability",
+                "subtopicDamId": "V6F000000001007",
+                "mustUse": true,
+                "footnotes": "Estudios en pacientes naïve y switch en la semana 48 y estudios en paciente naïve en la semana 96 y 144",
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "10a611fc-2de7-4121-a3ad-fdff6fe07b89",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10022/1/0",
+                        "documentName": "Andreatta K, et al. Efficacy of Bictegravir/Emtricitabine/Tenofovir Alafenamide (B/F/TAF) Versus Dolutegravir (DTG)-Based 3-Drug Regimens in Adults With HIV Who Have Suboptimal Antiretroviral\nAdherence. Póster 1613189 presentado en el IDWeek 2023. 11-15 octubre. Boston, EEUU"
+                    }
+                ],
+                "relatedClaims": []
+            },
+            {
+                "claimName": "CL-005847",
+                "claimDamId": "V1X00000000D129",
+                "claimId": "ac2145d2-6154-4d69-b719-ca2367a65c05",
+                "matchText": "Altas tasas de supresión virológica en los pacientes que reciben BIKTARVY® independientemente de la adherencia",
+                "topicDamId": "V6G000000001002",
+                "topicName": "Efficacy",
+                "subtopicName": "Broad Applicability",
+                "subtopicDamId": "V6F000000001007",
+                "mustUse": false,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "indicationNames": "HIV Treatment",
+                "matchTextVariants": [],
+                "references": [
+                    {
+                        "id": "d8518c65-d6af-440a-ae5f-3bca715e2af3",
+                        "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10022/1/0",
+                        "documentName": "Andreatta K, et al. Efficacy of Bictegravir/Emtricitabine/Tenofovir Alafenamide (B/F/TAF) Versus Dolutegravir (DTG)-Based 3-Drug Regimens in Adults With HIV Who Have Suboptimal Antiretroviral\nAdherence. Póster 1613189 presentado en el IDWeek 2023. 11-15 octubre. Boston, EEUU"
+                    }
+                ],
+                "relatedClaims": []
+            }
+        ],
+        "reusableTexts": [],
+        "components": [
+            {
+                "componentId": "dbc4993a-0c4c-41fb-be9c-2e169dca6f70",
+                "componentDocNumber": "COMP-0531",
+                "componentDamId": "9962_1_0",
+                "componentUrl": "https://d1t0wo1ho6nrgc.cloudfront.net/components/23dca590-e7be-45b6-98c6-e5796507d168/dbc4993a-0c4c-41fb-be9c-2e169dca6f70/9962_1_0.jpeg",
+                "subType": "Data Graphic",
+                "classification": "Data Infographic",
+                "topicDamId": "V6G000000001009",
+                "topicName": "Disease",
+                "componentName": "Supresión virólogica",
+                "mustUse": true,
+                "mlrStatus": "Available for Use",
+                "country": "Spain",
+                "relatedClaims": [
+                    {
+                        "id": "dd8080b7-44cd-4f2b-8608-3d1c087f82b6",
+                        "claimName": "CL-005846",
+                        "claimDamId": "V1X00000000D128",
+                        "mlrStatus": "Available for Use",
+                        "matchText": "Supresión virológica en participantes con baja adherencia (<85%)",
+                        "footnotes": "Estudios en pacientes naïve y switch en la semana 48 y estudios en paciente naïve en la semana 96 y 144",
+                        "references": [
+                            {
+                                "id": "10a611fc-2de7-4121-a3ad-fdff6fe07b89",
+                                "documentName": "Andreatta K, et al. Efficacy of Bictegravir/Emtricitabine/Tenofovir Alafenamide (B/F/TAF) Versus Dolutegravir (DTG)-Based 3-Drug Regimens in Adults With HIV Who Have Suboptimal Antiretroviral\nAdherence. Póster 1613189 presentado en el IDWeek 2023. 11-15 octubre. Boston, EEUU",
+                                "documentUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/10022/1/0"
+                            }
+                        ],
+                        "matchTextVariants": []
+                    }
+                ],
+                "relatedReusableTexts": []
+            }
+        ],
+        "businessRules": [],
+        "cmsdDocId": "19021",
+        "cmsdMajorV": null,
+        "cmsdMinorV": null,
+        "cmsdDocUrl": "https://sb-gilead-poc-global-promomats.veevavault.com/ui/#doc_info/19021",
+        "logos": [
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/modulePreviewArrow.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/mustUseGreenDot.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/mustUseRedDot.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/final-status.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/statusDraft.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/statusApproved.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/Intermediate.svg",
+            "https://d1t0wo1ho6nrgc.cloudfront.net/LOGO/infoIcon.svg"
+        ],
+        "sourceModuleDamName": null,
+        "sourceModuleMlrStatus": null,
+        "sourceModuleDamUrl": null,
+        "sourceModuleId": null,
+        "moduleDraftElementIncluded": null,
+        "businessRulePublished": null,
+        "hasUnpublishedBusinessRules": false,
+        "buisnessRuleSaved": null
+    }
 ]
