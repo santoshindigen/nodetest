@@ -39,7 +39,7 @@
                 },
                 {
                     "tagName": "mj-style",
-                    "content": "@media (max-width:480px) {\n    .section_6q158 > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_6q158 > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_zoq4r > div {\n        font-size: 16px !important;\n        text-align: left !important\n    }\n    .element_zoq4r {\n        padding: 20px 0px 10px 25px !important\n    }\n    .wrapper_smafo > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .wrapper_smafo > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_1etwj > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_1etwj > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_gy6ck > div {\n        font-size: 34px !important;\n        text-align: right !important\n    }\n    .element_gy6ck {\n        padding: 30px 25px 30px 0120px !important\n    }\n    .element_9tsqf {\n        padding: 30px 25px 30px 20px !important\n    }\n    .element_9tsqf > div {\n        text-align: right !important;\n        font-size: 13px !important\n    }\n    .section_jex5d > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_jex5d > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_1pcbb > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_1pcbb {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_rasre > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_rasre > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_g1ta6 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_g1ta6 {\n        padding: 0px 25px 0px 25px !important\n    }\n    .element_0fx1i {\n        padding: 0px 25px 0px 25px !important\n    }\n    .element_0fx1i > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_rn589 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_rn589 {\n        padding: 010px 25px 10px 25px !important\n    }\n    .section_156zl > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .section_156zl > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .section_97ebx > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_97ebx > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_twp79 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_twp79 {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_vlv2o > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_vlv2o > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_mwkm9 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_mwkm9 {\n        padding: 0px 25px 0px 25px !important\n    }\n    .section_6ol1v > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_6ol1v > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_7vkfk {\n        text-align: center !important;\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_mcndw {\n        padding: 10px 25px 10px 25px !important;\n        text-align: center !important\n    }\n    .section_k67bn > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_k67bn > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_brlen > div {\n        font-size: 11px !important;\n        text-align: left !important\n    }\n    .element_brlen {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_9yom1 > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_9yom1 {\n        padding: 5px 25px 5px 25px !important\n    }\n    .section_m5822 > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_m5822 > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .element_c1mfb > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_c1mfb {\n        padding: 5px 25px 5px 25px !important\n    }\n    .section_6rqip > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_6rqip > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .element_5vc3m > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_5vc3m {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_go8ne > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_go8ne {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_wzlw5 > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_wzlw5 {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_2dq5p {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_2dq5p > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .section_jb6cu > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_jb6cu > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_t67bk > div {\n        font-size: 10px !important;\n        text-align: center !important\n    }\n    .element_t67bk {\n        padding: 5px 0px 0px 0px !important\n    }\n    .section_mxi7r > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_mxi7r > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_1f12j {\n        padding: 20px 25px 0px 25px !important;\n        text-align: center !important\n    }\n    .element_1f12j > table {\n        display: inline-table !important;\n        width: auto !important\n    }\n    .element_1f12j td {\n        width: 129px !important;\n        max-width: 129px !important\n    }\n    .element_1f12j img {\n        width: 129px !important;\n        max-width: 129px !important;\n        height: auto !important\n    }\n    .element_kut3e img {\n        height: auto !important\n    }\n    .element_kut3e td {\n        width: auto !important\n    }\n    .element_kut3e {\n        padding: 10px 25px 10px 25px !important;\n        text-align: center !important\n    }\n    .element_kut3e > table {\n        display: inline-table !important;\n        width: auto !important\n    }\n    .element_kxdpe {\n        padding: 0px 25px 0px 25px !important\n    }\n    .element_kxdpe > div {\n        text-align: left !important\n    }\n    .element_mcndw img {\n        width: 261px !important;\n        max-width: 261px !important;\n        height: auto !important\n    }\n    .element_mcndw td {\n        width: 261px !important;\n        max-width: 261px !important\n    }\n    .section_mcl76 > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_mcl76 > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_sppk6 > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_sppk6 {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_jda8k > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_jda8k {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_eslia {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_eslia > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .section_mglde > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_mglde > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_oqftp > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_oqftp {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_c47ck > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_c47ck > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .element_050rq > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_050rq {\n        padding: 5px 25px 5px 25px !important\n    }\n    .section_ilccp > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_ilccp > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_zluu6 > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_zluu6 > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_y4zdl > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_y4zdl > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_61nbb > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_61nbb > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_jjhhp > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_jjhhp > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_8zdln > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_8zdln {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ns9lo {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ns9lo > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_bcnia {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_bcnia > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .section_kmmgr > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_kmmgr > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_inyvm > div {\n        line-height: 15px !important;\n        font-size: 12px !important;\n        text-align: center !important\n    }\n    .element_inyvm {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_z5rdc > table > tbody > tr > td {\n        padding: 20px 0px 0px 0px !important\n    }\n    .section_z5rdc > div > table > tbody > tr > td {\n        padding: 20px 0px 0px 0px !important\n    }\n    .element_c2hnu > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_c2hnu {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ghk8h > div {\n        font-size: 11px !important;\n        text-align: center !important\n    }\n    .element_ghk8h {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_03au6 {\n        padding: 0px 25px 10px 25px !important\n    }\n    .element_03au6 > div {\n        text-align: center !important;\n        font-size: 11px !important\n    }\n    .element_wf8bk {\n        padding: 0px 25px 10px 25px !important\n    }\n    .element_wf8bk > div {\n        font-size: 11px !important;\n        text-align: center !important\n    }\n    .element_ml1hm {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ml1hm > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_nyyjn > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_nyyjn {\n        padding: 20px 15px 20px 15px !important\n    }\n    .column_9uh8e > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .column_9uh8e > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n}",
+                    "content": "@media (max-width:480px) {\n    .section_6q158 > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_6q158 > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_zoq4r > div {\n        font-size: 16px !important;\n        text-align: center !important\n    }\n    .element_zoq4r {\n        padding: 20px 0px 10px 25px !important\n    }\n    .wrapper_smafo > table > tbody > tr > td {\n        padding: 0px 0px 20px 0px !important\n    }\n    .wrapper_smafo > div > table > tbody > tr > td {\n        padding: 0px 0px 20px 0px !important\n    }\n    .section_1etwj > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_1etwj > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_gy6ck > div {\n        font-size: 34px !important;\n        text-align: right !important\n    }\n    .element_gy6ck {\n        padding: 30px 25px 30px 0120px !important\n    }\n    .element_9tsqf {\n        padding: 30px 25px 30px 20px !important\n    }\n    .element_9tsqf > div {\n        text-align: right !important;\n        font-size: 13px !important\n    }\n    .section_jex5d > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_jex5d > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_1pcbb > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_1pcbb {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_rasre > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_rasre > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_g1ta6 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_g1ta6 {\n        padding: 0px 25px 0px 25px !important\n    }\n    .element_0fx1i {\n        padding: 0px 25px 0px 25px !important\n    }\n    .element_0fx1i > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_rn589 > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_rn589 {\n        padding: 010px 25px 10px 25px !important\n    }\n    .section_156zl > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .section_156zl > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .section_97ebx > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_97ebx > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_twp79 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_twp79 {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_vlv2o > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_vlv2o > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_mwkm9 > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_mwkm9 {\n        padding: 0px 25px 0px 25px !important\n    }\n    .section_6ol1v > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_6ol1v > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_7vkfk {\n        text-align: center !important;\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_mcndw {\n        padding: 10px 25px 10px 25px !important;\n        text-align: center !important\n    }\n    .section_k67bn > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_k67bn > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_brlen > div {\n        font-size: 11px !important;\n        text-align: left !important\n    }\n    .element_brlen {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_9yom1 > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_9yom1 {\n        padding: 5px 25px 5px 25px !important\n    }\n    .section_m5822 > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_m5822 > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .element_c1mfb > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_c1mfb {\n        padding: 5px 25px 5px 25px !important\n    }\n    .section_6rqip > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_6rqip > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .element_5vc3m > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_5vc3m {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_go8ne > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_go8ne {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_wzlw5 > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_wzlw5 {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_2dq5p {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_2dq5p > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .section_jb6cu > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_jb6cu > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_t67bk > div {\n        font-size: 10px !important;\n        text-align: center !important\n    }\n    .element_t67bk {\n        padding: 5px 0px 0px 0px !important\n    }\n    .section_mxi7r > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_mxi7r > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_1f12j {\n        padding: 20px 25px 0px 25px !important;\n        text-align: center !important\n    }\n    .element_1f12j > table {\n        display: inline-table !important;\n        width: auto !important\n    }\n    .element_1f12j td {\n        width: 129px !important;\n        max-width: 129px !important\n    }\n    .element_1f12j img {\n        width: 129px !important;\n        max-width: 129px !important;\n        height: auto !important\n    }\n    .element_kut3e img {\n        height: auto !important\n    }\n    .element_kut3e td {\n        width: auto !important\n    }\n    .element_kut3e {\n        padding: 10px 25px 10px 25px !important;\n        text-align: center !important\n    }\n    .element_kut3e > table {\n        display: inline-table !important;\n        width: auto !important\n    }\n    .element_kxdpe {\n        padding: 0px 25px 0px 25px !important\n    }\n    .element_kxdpe > div {\n        text-align: left !important\n    }\n    .element_mcndw img {\n        width: 261px !important;\n        max-width: 261px !important;\n        height: auto !important\n    }\n    .element_mcndw td {\n        width: 261px !important;\n        max-width: 261px !important\n    }\n    .section_mcl76 > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_mcl76 > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_sppk6 > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_sppk6 {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_jda8k > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_jda8k {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_eslia {\n        padding: 5px 25px 5px 25px !important\n    }\n    .element_eslia > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .section_mglde > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_mglde > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_oqftp > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_oqftp {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_c47ck > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_c47ck > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .element_050rq > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_050rq {\n        padding: 5px 25px 5px 25px !important\n    }\n    .section_ilccp > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_ilccp > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_zluu6 > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_zluu6 > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_y4zdl > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_y4zdl > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_61nbb > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_61nbb > div > table > tbody > tr > td {\n        padding: 5px 0px 5px 0px !important\n    }\n    .section_jjhhp > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_jjhhp > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_8zdln > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_8zdln {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ns9lo {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ns9lo > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_bcnia {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_bcnia > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .section_kmmgr > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_kmmgr > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .element_inyvm > div {\n        line-height: 15px !important;\n        font-size: 12px !important;\n        text-align: center !important\n    }\n    .element_inyvm {\n        padding: 10px 25px 10px 25px !important\n    }\n    .section_z5rdc > table > tbody > tr > td {\n        padding: 20px 0px 0px 0px !important\n    }\n    .section_z5rdc > div > table > tbody > tr > td {\n        padding: 20px 0px 0px 0px !important\n    }\n    .element_c2hnu > div {\n        font-size: 13px !important;\n        text-align: left !important\n    }\n    .element_c2hnu {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ghk8h > div {\n        font-size: 11px !important;\n        text-align: center !important\n    }\n    .element_ghk8h {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_03au6 {\n        padding: 0px 25px 10px 25px !important\n    }\n    .element_03au6 > div {\n        text-align: center !important;\n        font-size: 11px !important\n    }\n    .element_wf8bk {\n        padding: 0px 25px 10px 25px !important\n    }\n    .element_wf8bk > div {\n        font-size: 11px !important;\n        text-align: center !important\n    }\n    .element_ml1hm {\n        padding: 10px 25px 10px 25px !important\n    }\n    .element_ml1hm > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_nyyjn > div {\n        font-size: 12px !important;\n        text-align: left !important\n    }\n    .element_nyyjn {\n        padding: 20px 15px 20px 15px !important\n    }\n    .column_9uh8e > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .column_9uh8e > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .column_hq0f7 > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .column_hq0f7 > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_yoo3c > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .section_yoo3c > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .section_3uby8 > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .section_3uby8 > div > table > tbody > tr > td {\n        padding: 20px 0px 20px 0px !important\n    }\n    .column_m33pg > table > tbody > tr > td {\n        padding: 0px 0px 35px 0px !important\n    }\n    .column_m33pg > div > table > tbody > tr > td {\n        padding: 0px 0px 35px 0px !important\n    }\n    .element_bfgq9 {\n        padding: 0px 24px 10px 24px !important;\n        text-align: center !important\n    }\n    .element_bfgq9 > table {\n        display: inline-block !important\n    }\n    .element_bfgq9 > table > tbody > tr > td > p {\n        font-size: 13px !important\n    }\n    .element_bfgq9 > table > tbody > tr > td > a {\n        font-size: 13px !important\n    }\n    .section_06esv > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .section_06esv > div > table > tbody > tr > td {\n        padding: 0px 0px 0px 0px !important\n    }\n    .element_ajg42 > div {\n        text-align: left !important;\n        font-size: 13px !important\n    }\n    .element_ajg42 {\n        padding: 10px 25px 0px 25px !important\n    }\n    .element_cu8hs {\n        padding: 10px 10px 10px 10px !important\n    }\n    .element_cu8hs > div {\n        font-size: 13px !important;\n        text-align: center !important\n    }\n    .column_2pob3 > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .column_2pob3 > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .column_w029k > table > tbody > tr > td {\n        padding: 0px 6px 0px 0px !important\n    }\n    .column_w029k > div > table > tbody > tr > td {\n        padding: 0px 6px 0px 0px !important\n    }\n    .column_xer0m > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n    .column_xer0m > div > table > tbody > tr > td {\n        padding: undefined undefined undefined undefined !important\n    }\n}",
                     "attributes": {
                         "id": "padDeskMob"
                     }
@@ -56,7 +56,7 @@
                 {
                     "tagName": "mj-wrapper",
                     "mobilePadding": {
-                        "padding-top": "20px",
+                        "padding-top": "0px",
                         "padding-right": "0px",
                         "padding-bottom": "20px",
                         "padding-left": "0px"
@@ -79,7 +79,7 @@
                                 "padding-right": "0px",
                                 "padding-left": "0px"
                             },
-                            "id": "zwq",
+                            "id": "2dt",
                             "isLocked": false,
                             "children": [
                                 {
@@ -87,7 +87,7 @@
                                     "attributes": {
                                         "width": "100%"
                                     },
-                                    "id": "7pf",
+                                    "id": "xbk",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -121,8 +121,14 @@
                                             "uniqueClass": "element_t67bk",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "lod",
-                                            "mobileLineHeight": {}
+                                            "id": "o6j",
+                                            "mobileLineHeight": {},
+                                            "mobileFontSizeSet": true,
+                                            "mobileAlignSet": true,
+                                            "mobilePaddingSet": true,
+                                            "desktopLastLineHeight": {
+                                                "line-height": "15px"
+                                            }
                                         }
                                     ],
                                     "mobilePadding": {},
@@ -134,7 +140,8 @@
                             "mobileLineHeight": {},
                             "mobileAlign": {},
                             "isStacking": false,
-                            "uniqueClass": "section_jb6cu"
+                            "uniqueClass": "section_jb6cu",
+                            "mobilePaddingSet": true
                         },
                         {
                             "iconHtml": "<div class=\"icon-column col\"></div>",
@@ -147,26 +154,32 @@
                                 "padding-left": "0px"
                             },
                             "mobileFontSize": {},
-                            "id": "uhm",
+                            "id": "naj",
                             "isLocked": false,
                             "attributes": {
                                 "css-class": "section_6q158",
-                                "padding-top": "30px",
-                                "padding-bottom": "50px",
+                                "padding-top": "0px",
+                                "padding-bottom": "0px",
                                 "padding-right": "0px",
                                 "padding-left": "0px",
                                 "background-repeat": "no-repeat",
-                                "background-url": "https://d936lhxp4lgiz.cloudfront.net/879617202b43453da85a7f8f3c00464db4681be7/4100c78fe536_banner_resize_1200_487px-1794898957036.png",
+                                "background-url": "https://d936lhxp4lgiz.cloudfront.net/879617202b43453da85a7f8f3c00464db4681be7/img1-1794983938758.jpeg",
                                 "background-size": "contain",
-                                "background-position": "top center"
+                                "background-position": "center center"
                             },
                             "children": [
                                 {
                                     "tagName": "mj-column",
                                     "attributes": {
-                                        "width": "100%"
+                                        "width": "100%",
+                                        "css-class": "column_hq0f7",
+                                        "padding-top": "0px",
+                                        "padding-bottom": "0px",
+                                        "padding-right": "0px",
+                                        "padding-left": "0px",
+                                        "vertical-align": "top"
                                     },
-                                    "id": "51w",
+                                    "id": "nwy",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -182,30 +195,46 @@
                                                 "font-size": "16px"
                                             },
                                             "mobileAlign": {
-                                                "align": "left"
+                                                "align": "center"
                                             },
-                                            "content": "<div><font color=\"#faf5f5\"><b>Free Text</b></font></div>",
+                                            "content": "<div><br></div><div><br></div><div><br></div><div><font color=\"#faf5f5\"><b><br></b></font></div><div><font color=\"#faf5f5\"><b><br></b></font></div><div><font color=\"#faf5f5\"><b>Free Text</b></font></div><div><font color=\"#faf5f5\"><b><br></b></font></div><div><font color=\"#faf5f5\"><b><br></b></font></div>",
                                             "attributes": {
                                                 "font-size": "16px",
-                                                "line-height": "15px",
+                                                "line-height": "12px",
                                                 "css-class": "element_zoq4r",
-                                                "padding-top": "20px",
-                                                "padding-bottom": "10px",
+                                                "padding-top": "0px",
+                                                "padding-bottom": "0px",
                                                 "padding-right": "0px",
-                                                "padding-left": "25px",
-                                                "align": "left"
+                                                "padding-left": "0px",
+                                                "align": "center",
+                                                "text-transform": "capitalize"
                                             },
                                             "starColorOnSelection": {},
                                             "uniqueClass": "element_zoq4r",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "416",
+                                            "id": "507",
                                             "mobileLineHeight": {},
-                                            "mobilePaddingSet": true
+                                            "mobilePaddingSet": true,
+                                            "mobileFontSizeSet": true,
+                                            "desktopLastLineHeight": {
+                                                "line-height": "12px"
+                                            },
+                                            "mobileAlignSet": true
                                         }
                                     ],
-                                    "mobilePadding": {},
-                                    "mobileFontSize": {}
+                                    "mobilePadding": {
+                                        "padding-top": "0px",
+                                        "padding-right": "0px",
+                                        "padding-bottom": "0px",
+                                        "padding-left": "0px"
+                                    },
+                                    "mobileFontSize": {},
+                                    "starColorOnSelection": {},
+                                    "mobileLineHeight": {},
+                                    "mobileAlign": {},
+                                    "uniqueClass": "column_hq0f7",
+                                    "mobilePaddingSet": true
                                 }
                             ],
                             "starColorOnSelection": {},
@@ -213,7 +242,8 @@
                             "mobileAlign": {},
                             "uniqueClass": "section_6q158",
                             "isStacking": false,
-                            "mobilePaddingSet": true
+                            "mobilePaddingSet": true,
+                            "mobileReverseStack": false
                         },
                         {
                             "iconHtml": "<div class=\"icon-column col\"></div>",
@@ -226,12 +256,12 @@
                             },
                             "attributes": {
                                 "css-class": "section_jex5d",
-                                "padding-top": "20px",
-                                "padding-bottom": "20px",
+                                "padding-top": "0px",
+                                "padding-bottom": "0px",
                                 "padding-right": "0px",
                                 "padding-left": "0px"
                             },
-                            "id": "1k4",
+                            "id": "q6l",
                             "isLocked": false,
                             "children": [
                                 {
@@ -239,7 +269,7 @@
                                     "attributes": {
                                         "width": "100%"
                                     },
-                                    "id": "hcc",
+                                    "id": "afw",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -257,7 +287,7 @@
                                             "mobileAlign": {
                                                 "align": "left"
                                             },
-                                            "content": "<div>\n\t\r\n{{customText(60)}}</div>",
+                                            "content": "<div>\n\t\nDear HCP,</div>",
                                             "attributes": {
                                                 "font-size": "13px",
                                                 "line-height": "15px",
@@ -272,7 +302,7 @@
                                             "uniqueClass": "element_1pcbb",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "d0k",
+                                            "id": "y49",
                                             "mobileLineHeight": {}
                                         }
                                     ],
@@ -304,7 +334,7 @@
                                 "padding-right": "0px",
                                 "padding-left": "0px"
                             },
-                            "id": "iej",
+                            "id": "x34",
                             "isLocked": false,
                             "children": [
                                 {
@@ -312,7 +342,7 @@
                                     "attributes": {
                                         "width": "100%"
                                     },
-                                    "id": "nn4",
+                                    "id": "91w",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -344,7 +374,7 @@
                                             "uniqueClass": "element_twp79",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "6po",
+                                            "id": "kee",
                                             "mobileLineHeight": {}
                                         }
                                     ],
@@ -376,15 +406,20 @@
                                 "padding-right": "0px",
                                 "padding-left": "0px"
                             },
-                            "id": "uq1",
+                            "id": "3r8",
                             "isLocked": false,
                             "children": [
                                 {
                                     "tagName": "mj-column",
                                     "attributes": {
-                                        "width": "100%"
+                                        "width": "100%",
+                                        "css-class": "column_m33pg",
+                                        "padding-top": "0px",
+                                        "padding-bottom": "35px",
+                                        "padding-right": "0px",
+                                        "padding-left": "0px"
                                     },
-                                    "id": "elf",
+                                    "id": "8j9",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -402,13 +437,13 @@
                                             "mobileAlign": {
                                                 "align": "left"
                                             },
-                                            "content": "<div> \t\r\n \r\nIf you have any questions about how TRODELVY can support your eligible HR+/HER2− mBC patients, please do not hesitate to reach out.\r\n</div>",
+                                            "content": "<div><span style=\"background-color: transparent;\">Kind regards,&nbsp;</span></div><div><span style=\"background-color: transparent;\"><br></span></div><div><span style=\"background-color: transparent;\">G</span><span style=\"background-color: transparent;\">ilead Oncology Team</span></div>",
                                             "attributes": {
                                                 "font-size": "13px",
                                                 "line-height": "15px",
                                                 "css-class": "element_rn589",
                                                 "padding-top": "010px",
-                                                "padding-bottom": "10px",
+                                                "padding-bottom": "0px",
                                                 "padding-right": "25px",
                                                 "padding-left": "25px"
                                             },
@@ -416,46 +451,23 @@
                                             "uniqueClass": "element_rn589",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "bxp",
-                                            "mobileLineHeight": {}
-                                        },
-                                        {
-                                            "icon": "short_text",
-                                            "name": "builder.text",
-                                            "tagName": "mj-text",
-                                            "mobilePadding": {
-                                                "padding-top": "0px",
-                                                "padding-right": "25px",
-                                                "padding-bottom": "0px",
-                                                "padding-left": "25px"
-                                            },
-                                            "mobileFontSize": {
-                                                "font-size": "13px"
-                                            },
-                                            "mobileAlign": {
-                                                "align": "left"
-                                            },
-                                            "content": "<div> \n{{customText[Kind regards|Sincerely|Cordially|Respectfully]}},\n{</div><div>{userName}}</div><div><br></div><div>{{User.Title}}</div><div>&nbsp;</div><div>{{userEmailAddress}}</div><div><br></div><div>{{User.MobilePhone}}</div>",
-                                            "attributes": {
-                                                "font-size": "13px",
-                                                "line-height": "15px",
-                                                "css-class": "element_g1ta6",
-                                                "padding-top": "010px",
-                                                "padding-bottom": "0px",
-                                                "padding-right": "25px",
-                                                "padding-left": "25px"
-                                            },
-                                            "starColorOnSelection": {},
-                                            "uniqueClass": "element_g1ta6",
-                                            "columnIndex": 0,
-                                            "sectionIndex": 0,
-                                            "id": "j08",
+                                            "id": "3x6",
                                             "mobileLineHeight": {},
                                             "mobilePaddingSet": true
                                         }
                                     ],
-                                    "mobilePadding": {},
-                                    "mobileFontSize": {}
+                                    "mobilePadding": {
+                                        "padding-top": "0px",
+                                        "padding-right": "0px",
+                                        "padding-bottom": "35px",
+                                        "padding-left": "0px"
+                                    },
+                                    "mobileFontSize": {},
+                                    "starColorOnSelection": {},
+                                    "mobileLineHeight": {},
+                                    "mobileAlign": {},
+                                    "uniqueClass": "column_m33pg",
+                                    "mobilePaddingSet": true
                                 }
                             ],
                             "starColorOnSelection": {},
@@ -470,78 +482,215 @@
                             "iconHtml": "<div class=\"icon-column col\"></div>",
                             "tagName": "mj-section",
                             "mobilePadding": {
-                                "padding-top": "0px",
+                                "padding-top": "20px",
                                 "padding-right": "0px",
-                                "padding-bottom": "0px",
+                                "padding-bottom": "20px",
                                 "padding-left": "0px"
                             },
                             "attributes": {
-                                "css-class": "section_6ol1v",
-                                "padding-top": "0px",
-                                "padding-bottom": "0px",
+                                "css-class": "section_3uby8",
+                                "padding-top": "20px",
+                                "padding-bottom": "20px",
                                 "padding-right": "0px",
-                                "padding-left": "0px"
+                                "padding-left": "0px",
+                                "background-color": "#207287"
                             },
-                            "id": "uxa",
+                            "id": "vbm",
                             "isLocked": false,
                             "children": [
                                 {
                                     "tagName": "mj-column",
                                     "attributes": {
-                                        "width": "100%"
+                                        "width": "100%",
+                                        "css-class": "column_xer0m",
+                                        "padding-top": "0px",
+                                        "padding-bottom": "0px",
+                                        "padding-right": "0px",
+                                        "padding-left": "0px"
                                     },
-                                    "id": "nne",
+                                    "id": "f3i",
                                     "children": [
                                         {
-                                            "icon": "photo",
-                                            "name": "builder.image",
-                                            "tagName": "mj-image",
-                                            "mobilePadding": {
-                                                "padding-top": "10px",
-                                                "padding-right": "25px",
+                                            "icon": "link",
+                                            "name": "builder.button",
+                                            "tagName": "mj-button",
+                                            "content": "TRODELVY PI",
+                                            "attributes": {
+                                                "padding-top": "0px",
                                                 "padding-bottom": "10px",
-                                                "padding-left": "25px"
+                                                "padding-left": "24px",
+                                                "padding-right": "24px",
+                                                "color": "#050505",
+                                                "css-class": "element_bfgq9",
+                                                "approved": true,
+                                                "approvedContentId": "approved_5f140a7db53bd",
+                                                "background-color": "#fcfcfc",
+                                                "font-weight": "700",
+                                                "border-radius": "0px"
                                             },
-                                            "mobileFontSize": {},
+                                            "uniqueClass": "element_bfgq9",
+                                            "mobilePadding": {
+                                                "padding-top": "0px",
+                                                "padding-right": "24px",
+                                                "padding-bottom": "10px",
+                                                "padding-left": "24px"
+                                            },
                                             "mobileAlign": {
                                                 "align": "center"
                                             },
-                                            "attributes": {
-                                                "src": "https://d936lhxp4lgiz.cloudfront.net/879617202b43453da85a7f8f3c00464db4681be7/ad2f4c56a2c4_91bf3f48863c_logo.png",
-                                                "css-class": "element_mcndw",
-                                                "padding-top": "10px",
-                                                "padding-bottom": "10px",
-                                                "padding-right": "25px",
-                                                "padding-left": "25px",
-                                                "approved": true,
-                                                "approvedContentId": "approved_0d601c490f6a08",
-                                                "width": "261px",
-                                                "align": "left"
+                                            "mobileFontSize": {
+                                                "font-size": "13px"
                                             },
-                                            "starColorOnSelection": {},
-                                            "uniqueClass": "element_mcndw",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "1c2",
+                                            "id": "gty",
+                                            "starColorOnSelection": {},
                                             "mobileLineHeight": {},
-                                            "aspectRatio": true,
-                                            "mobileWidth": {
-                                                "width": "261px"
-                                            },
-                                            "mobileHeight": {},
-                                            "mobileAlignSet": true
+                                            "mobileAlignSet": true,
+                                            "mobilePaddingSet": true
                                         }
                                     ],
                                     "mobilePadding": {},
-                                    "mobileFontSize": {}
+                                    "mobileFontSize": {},
+                                    "starColorOnSelection": {},
+                                    "mobileLineHeight": {},
+                                    "mobileAlign": {},
+                                    "uniqueClass": "column_xer0m"
                                 }
                             ],
                             "starColorOnSelection": {},
                             "mobileFontSize": {},
                             "mobileLineHeight": {},
                             "mobileAlign": {},
-                            "uniqueClass": "section_6ol1v",
                             "isStacking": false,
+                            "uniqueClass": "section_3uby8",
+                            "mobilePaddingSet": true
+                        },
+                        {
+                            "iconHtml": "<div class=\"icon-column col\"></div>",
+                            "tagName": "mj-section",
+                            "mobilePadding": {
+                                "padding-top": "0px",
+                                "padding-right": "0px",
+                                "padding-bottom": "0px",
+                                "padding-left": "0px"
+                            },
+                            "attributes": {
+                                "css-class": "section_06esv",
+                                "padding-top": "0px",
+                                "padding-bottom": "0px",
+                                "padding-right": "0px",
+                                "padding-left": "0px"
+                            },
+                            "id": "itf",
+                            "isLocked": false,
+                            "children": [
+                                {
+                                    "tagName": "mj-column",
+                                    "attributes": {
+                                        "width": "100%",
+                                        "css-class": "column_w029k",
+                                        "padding-top": "0px",
+                                        "padding-bottom": "0px",
+                                        "padding-right": "6px",
+                                        "padding-left": "0px",
+                                        "border": "2px solid #ffffff",
+                                        "background-color": "#57585b"
+                                    },
+                                    "id": "yxn",
+                                    "children": [
+                                        {
+                                            "icon": "short_text",
+                                            "name": "builder.text",
+                                            "tagName": "mj-text",
+                                            "mobilePadding": {
+                                                "padding-top": "10px",
+                                                "padding-right": "25px",
+                                                "padding-bottom": "0px",
+                                                "padding-left": "25px"
+                                            },
+                                            "mobileFontSize": {
+                                                "font-size": "13px"
+                                            },
+                                            "mobileAlign": {
+                                                "align": "left"
+                                            },
+                                            "content": "<div>This medicinal product is subject to additional monitoring. This will allow quick identification of new safety information. Healthcare professionals are asked to report any suspected adverse reactions. Consult the SmPC for how to report adverse reactions.</div><div><br></div><div><br></div>",
+                                            "attributes": {
+                                                "font-size": "13px",
+                                                "line-height": "15px",
+                                                "css-class": "element_ajg42",
+                                                "padding-top": "10px",
+                                                "padding-bottom": "0px",
+                                                "padding-right": "25px",
+                                                "padding-left": "25px",
+                                                "align": "left",
+                                                "container-background-color": "#57585b",
+                                                "color": "#fcf7f7"
+                                            },
+                                            "starColorOnSelection": {},
+                                            "uniqueClass": "element_ajg42",
+                                            "columnIndex": 0,
+                                            "sectionIndex": 0,
+                                            "id": "vgr",
+                                            "mobileLineHeight": {},
+                                            "mobilePaddingSet": true
+                                        },
+                                        {
+                                            "icon": "short_text",
+                                            "name": "builder.text",
+                                            "tagName": "mj-text",
+                                            "mobilePadding": {
+                                                "padding": "10px"
+                                            },
+                                            "mobileFontSize": {
+                                                "font-size": "13px"
+                                            },
+                                            "mobileAlign": {
+                                                "align": "center"
+                                            },
+                                            "content": "<div><span style=\"background-color: transparent;\">Adverse events should be reported.&nbsp;</span></div><div>Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or via the Yellow Card app (download from the Apple App Store or Google Play Store). Adverse events should also be reported to Gilead to safety_FC@gilead.com or ‌+‌4‌4‌ ‌(‌0‌)‌ ‌1‌2‌2‌3‌ ‌8‌9‌7‌5‌0‌0‌. TRODELVY is a biological medicine, healthcare professionals should report adverse reactions by brand name and batch number.</div>",
+                                            "attributes": {
+                                                "font-size": "13px",
+                                                "line-height": "15px",
+                                                "css-class": "element_cu8hs",
+                                                "align": "center",
+                                                "container-background-color": "#57585b",
+                                                "color": "#faf7f7",
+                                                "padding": "10px"
+                                            },
+                                            "starColorOnSelection": {},
+                                            "uniqueClass": "element_cu8hs",
+                                            "columnIndex": 0,
+                                            "sectionIndex": 0,
+                                            "id": "2dm",
+                                            "mobileLineHeight": {},
+                                            "desktopLastLineHeight": {
+                                                "line-height": "15px"
+                                            },
+                                            "mobileAlignSet": true
+                                        }
+                                    ],
+                                    "mobilePadding": {
+                                        "padding-top": "0px",
+                                        "padding-right": "6px",
+                                        "padding-bottom": "0px",
+                                        "padding-left": "0px"
+                                    },
+                                    "mobileFontSize": {},
+                                    "starColorOnSelection": {},
+                                    "mobileLineHeight": {},
+                                    "mobileAlign": {},
+                                    "uniqueClass": "column_w029k",
+                                    "mobilePaddingSet": true
+                                }
+                            ],
+                            "starColorOnSelection": {},
+                            "mobileFontSize": {},
+                            "mobileLineHeight": {},
+                            "mobileAlign": {},
+                            "isStacking": false,
+                            "uniqueClass": "section_06esv",
                             "mobilePaddingSet": true
                         },
                         {
@@ -552,7 +701,7 @@
                                 "padding-left": "0px",
                                 "sectionName": "Footnotes",
                                 "css-class": "section_c47ck",
-                                "background-color": "#0f0f0f"
+                                "background-color": "#57585b"
                             },
                             "mobilePadding": {
                                 "padding-top": "5px",
@@ -569,7 +718,7 @@
                                     "attributes": {
                                         "width": "100%"
                                     },
-                                    "id": "3q8",
+                                    "id": "27o",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -592,8 +741,8 @@
                                             "attributes": {
                                                 "font-size": "12px",
                                                 "line-height": "17px",
-                                                "padding-top": "5px",
-                                                "padding-bottom": "5px",
+                                                "padding-top": "0px",
+                                                "padding-bottom": "0px",
                                                 "padding-right": "25px",
                                                 "padding-left": "25px",
                                                 "block_type": "Footnotes",
@@ -602,26 +751,38 @@
                                             },
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "55u",
+                                            "id": "uyd",
                                             "starColorOnSelection": {},
                                             "mobileLineHeight": {},
                                             "uniqueClass": "element_050rq",
                                             "desktopLastLineHeight": {
                                                 "line-height": "17px"
-                                            }
+                                            },
+                                            "mobileFontSizeSet": true,
+                                            "mobilePaddingSet": true,
+                                            "el_id": "",
+                                            "relatedTo": "",
+                                            "symbol": "",
+                                            "claimSymbol": "",
+                                            "claimText": "",
+                                            "el_data_type": "",
+                                            "el_type": "",
+                                            "elementName": "",
+                                            "moduleName": ""
                                         }
                                     ],
                                     "mobilePadding": {},
                                     "mobileFontSize": {}
                                 }
                             ],
-                            "id": "71o",
+                            "id": "0vi",
                             "starColorOnSelection": {},
                             "mobileFontSize": {},
                             "mobileLineHeight": {},
                             "mobileAlign": {},
                             "uniqueClass": "section_c47ck",
-                            "isStacking": false
+                            "isStacking": false,
+                            "mobilePaddingSet": true
                         },
                         {
                             "attributes": {
@@ -631,7 +792,7 @@
                                 "padding-left": "0px",
                                 "sectionName": "Glossary",
                                 "css-class": "section_zluu6",
-                                "background-color": "#0d0d0d"
+                                "background-color": "#57585b"
                             },
                             "mobilePadding": {
                                 "padding-top": "5px",
@@ -648,7 +809,7 @@
                                     "attributes": {
                                         "width": "100%"
                                     },
-                                    "id": "70t",
+                                    "id": "71b",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -682,23 +843,38 @@
                                             },
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "9sc",
+                                            "id": "fug",
                                             "starColorOnSelection": {},
                                             "mobileLineHeight": {},
-                                            "uniqueClass": "element_eslia"
+                                            "uniqueClass": "element_eslia",
+                                            "mobileFontSizeSet": true,
+                                            "mobilePaddingSet": true,
+                                            "el_id": "",
+                                            "relatedTo": "",
+                                            "symbol": "",
+                                            "claimSymbol": "",
+                                            "claimText": "",
+                                            "el_data_type": "",
+                                            "el_type": "",
+                                            "elementName": "",
+                                            "moduleName": "",
+                                            "desktopLastLineHeight": {
+                                                "line-height": "17px"
+                                            }
                                         }
                                     ],
                                     "mobilePadding": {},
                                     "mobileFontSize": {}
                                 }
                             ],
-                            "id": "swd",
+                            "id": "rmh",
                             "starColorOnSelection": {},
                             "mobileFontSize": {},
                             "mobileLineHeight": {},
                             "mobileAlign": {},
                             "isStacking": false,
-                            "uniqueClass": "section_zluu6"
+                            "uniqueClass": "section_zluu6",
+                            "mobilePaddingSet": true
                         },
                         {
                             "attributes": {
@@ -708,7 +884,7 @@
                                 "padding-left": "0px",
                                 "sectionName": "References",
                                 "css-class": "section_61nbb",
-                                "background-color": "#121111"
+                                "background-color": "#57585b"
                             },
                             "mobilePadding": {
                                 "padding-top": "5px",
@@ -725,7 +901,7 @@
                                     "attributes": {
                                         "width": "100%"
                                     },
-                                    "id": "6ft",
+                                    "id": "cyk",
                                     "children": [
                                         {
                                             "icon": "short_text",
@@ -754,242 +930,43 @@
                                                 "padding-left": "25px",
                                                 "block_type": "References",
                                                 "css-class": "element_jda8k",
-                                                "color": "#f7f0f0"
+                                                "color": "#f7f0f0",
+                                                "align": "left"
                                             },
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "i0b",
+                                            "id": "dib",
                                             "starColorOnSelection": {},
                                             "mobileLineHeight": {},
-                                            "uniqueClass": "element_jda8k"
-                                        }
-                                    ],
-                                    "mobilePadding": {},
-                                    "mobileFontSize": {}
-                                }
-                            ],
-                            "id": "8t1",
-                            "starColorOnSelection": {},
-                            "mobileFontSize": {},
-                            "mobileLineHeight": {},
-                            "mobileAlign": {},
-                            "isStacking": false,
-                            "uniqueClass": "section_61nbb"
-                        },
-                        {
-                            "iconHtml": "<div class=\"icon-column col\"></div>",
-                            "tagName": "mj-section",
-                            "mobilePadding": {
-                                "padding-top": "20px",
-                                "padding-right": "0px",
-                                "padding-bottom": "20px",
-                                "padding-left": "0px"
-                            },
-                            "attributes": {
-                                "css-class": "section_jjhhp",
-                                "padding-top": "20px",
-                                "padding-bottom": "20px",
-                                "padding-right": "0px",
-                                "padding-left": "0px"
-                            },
-                            "id": "zqc",
-                            "isLocked": false,
-                            "children": [
-                                {
-                                    "tagName": "mj-column",
-                                    "attributes": {
-                                        "width": "100%"
-                                    },
-                                    "id": "n5o",
-                                    "children": [
-                                        {
-                                            "icon": "short_text",
-                                            "name": "builder.text",
-                                            "tagName": "mj-text",
-                                            "mobilePadding": {
-                                                "padding-top": "10px",
-                                                "padding-right": "25px",
-                                                "padding-bottom": "10px",
-                                                "padding-left": "25px"
-                                            },
-                                            "mobileFontSize": {
-                                                "font-size": "12px"
-                                            },
-                                            "mobileAlign": {
-                                                "align": "left"
-                                            },
-                                            "content": "<div>Read Prescribing Information: United Kingdom \n<a href=\"https://www.emcpi.com/pi/40280\" target=\"_blank\" class=\"blueLink\" id=\"link-1\" style=\"cursor: pointer;color:#0c0c0d!important;\"><font color=\"#0c0c0d\">Trodelvy® (sacituzumab govitecan)</font></a></div>",
-                                            "attributes": {
-                                                "font-size": "12px",
-                                                "line-height": "15px",
-                                                "css-class": "element_8zdln",
-                                                "padding-top": "10px",
-                                                "padding-bottom": "10px",
-                                                "padding-right": "25px",
-                                                "padding-left": "25px",
-                                                "color": "#0a0909"
-                                            },
-                                            "starColorOnSelection": {},
-                                            "uniqueClass": "element_8zdln",
-                                            "columnIndex": 0,
-                                            "sectionIndex": 0,
-                                            "id": "13n",
-                                            "mobileLineHeight": {}
-                                        },
-                                        {
-                                            "icon": "short_text",
-                                            "name": "builder.text",
-                                            "tagName": "mj-text",
-                                            "mobilePadding": {
-                                                "padding-top": "10px",
-                                                "padding-right": "25px",
-                                                "padding-bottom": "10px",
-                                                "padding-left": "25px"
-                                            },
-                                            "mobileFontSize": {
-                                                "font-size": "12px"
-                                            },
-                                            "mobileAlign": {
-                                                "align": "left"
-                                            },
-                                            "content": "<div>TRODELVY is indicated for the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (mTNBC) who have received two or more prior lines of systemic therapies, at least one of them given for unresectable locally advanced or metastatic disease.\n</div>",
-                                            "attributes": {
-                                                "font-size": "12px",
-                                                "line-height": "15px",
-                                                "css-class": "element_ns9lo",
-                                                "padding-top": "10px",
-                                                "padding-bottom": "10px",
-                                                "padding-right": "25px",
-                                                "padding-left": "25px",
-                                                "align": "left"
-                                            },
-                                            "starColorOnSelection": {},
-                                            "uniqueClass": "element_ns9lo",
-                                            "columnIndex": 0,
-                                            "sectionIndex": 0,
-                                            "id": "9va",
-                                            "mobileLineHeight": {},
+                                            "uniqueClass": "element_jda8k",
+                                            "mobileFontSizeSet": true,
+                                            "mobilePaddingSet": true,
+                                            "el_id": "",
+                                            "relatedTo": "",
+                                            "symbol": "",
+                                            "claimSymbol": "",
+                                            "claimText": "",
+                                            "el_data_type": "",
+                                            "el_type": "",
+                                            "elementName": "",
+                                            "moduleName": "",
                                             "desktopLastLineHeight": {
-                                                "line-height": "15px"
+                                                "line-height": "17px"
                                             }
-                                        },
-                                        {
-                                            "icon": "short_text",
-                                            "name": "builder.text",
-                                            "tagName": "mj-text",
-                                            "mobilePadding": {
-                                                "padding-top": "10px",
-                                                "padding-right": "25px",
-                                                "padding-bottom": "10px",
-                                                "padding-left": "25px"
-                                            },
-                                            "mobileFontSize": {
-                                                "font-size": "12px"
-                                            },
-                                            "mobileAlign": {
-                                                "align": "left"
-                                            },
-                                            "content": "<div>TRODELVY as monotherapy is indicated for the treatment of adult patients with unresectable or metastatic hormone receptor (HR)-positive, HER2-negative breast cancer who have received endocrine-based therapy, and at least two additional systemic therapies in the advanced setting.</div>",
-                                            "attributes": {
-                                                "font-size": "12px",
-                                                "line-height": "15px",
-                                                "css-class": "element_bcnia",
-                                                "padding-top": "10px",
-                                                "padding-bottom": "10px",
-                                                "padding-right": "25px",
-                                                "padding-left": "25px"
-                                            },
-                                            "starColorOnSelection": {},
-                                            "uniqueClass": "element_bcnia",
-                                            "columnIndex": 0,
-                                            "sectionIndex": 0,
-                                            "id": "3qq",
-                                            "mobileLineHeight": {}
                                         }
                                     ],
                                     "mobilePadding": {},
                                     "mobileFontSize": {}
                                 }
                             ],
+                            "id": "w9o",
                             "starColorOnSelection": {},
                             "mobileFontSize": {},
                             "mobileLineHeight": {},
                             "mobileAlign": {},
                             "isStacking": false,
-                            "uniqueClass": "section_jjhhp"
-                        },
-                        {
-                            "iconHtml": "<div class=\"icon-column col\"></div>",
-                            "tagName": "mj-section",
-                            "mobilePadding": {
-                                "padding-top": "20px",
-                                "padding-right": "0px",
-                                "padding-bottom": "20px",
-                                "padding-left": "0px"
-                            },
-                            "attributes": {
-                                "css-class": "section_kmmgr",
-                                "padding-top": "20px",
-                                "padding-bottom": "20px",
-                                "padding-right": "0px",
-                                "padding-left": "0px",
-                                "border": "2px solid #080707"
-                            },
-                            "id": "tzr",
-                            "isLocked": false,
-                            "children": [
-                                {
-                                    "tagName": "mj-column",
-                                    "attributes": {
-                                        "width": "100%"
-                                    },
-                                    "id": "omt",
-                                    "children": [
-                                        {
-                                            "icon": "short_text",
-                                            "name": "builder.text",
-                                            "tagName": "mj-text",
-                                            "mobilePadding": {
-                                                "padding-top": "10px",
-                                                "padding-right": "25px",
-                                                "padding-bottom": "10px",
-                                                "padding-left": "25px"
-                                            },
-                                            "mobileFontSize": {
-                                                "font-size": "12px"
-                                            },
-                                            "mobileAlign": {
-                                                "align": "center"
-                                            },
-                                            "content": "<div><b>Adverse events should be reported.&nbsp;</b></div><div><b>For the UK, reporting forms and information can be found at www.mhra.gov.uk/yello\nwcard\nor via the Yellow Card app (download from the Apple App Store or Google Play Store). Adverse events should also be reported to Gilead to safety_FC@gilead.com or +44 (0) 1223 897500. Trodelvy® is a biological medicine, healthcare professionals should report adverse reactions by brand name and batch number.</b></div>",
-                                            "attributes": {
-                                                "font-size": "12px",
-                                                "line-height": "15px",
-                                                "css-class": "element_inyvm",
-                                                "padding-top": "10px",
-                                                "padding-bottom": "10px",
-                                                "padding-right": "25px",
-                                                "padding-left": "25px",
-                                                "align": "center"
-                                            },
-                                            "starColorOnSelection": {},
-                                            "uniqueClass": "element_inyvm",
-                                            "columnIndex": 0,
-                                            "sectionIndex": 0,
-                                            "id": "i3m",
-                                            "mobileLineHeight": {}
-                                        }
-                                    ],
-                                    "mobilePadding": {},
-                                    "mobileFontSize": {}
-                                }
-                            ],
-                            "starColorOnSelection": {},
-                            "mobileFontSize": {},
-                            "mobileLineHeight": {},
-                            "mobileAlign": {},
-                            "uniqueClass": "section_kmmgr",
-                            "isStacking": false
+                            "uniqueClass": "section_61nbb",
+                            "mobilePaddingSet": true
                         },
                         {
                             "iconHtml": "<div class=\"icon-column col\"></div>",
@@ -1002,12 +979,12 @@
                             },
                             "attributes": {
                                 "css-class": "section_z5rdc",
-                                "padding-top": "20px",
+                                "padding-top": "0px",
                                 "padding-bottom": "0px",
                                 "padding-right": "0px",
                                 "padding-left": "0px"
                             },
-                            "id": "1qc",
+                            "id": "a8x",
                             "isLocked": false,
                             "children": [
                                 {
@@ -1020,7 +997,7 @@
                                         "padding-right": "0px",
                                         "padding-left": "0px"
                                     },
-                                    "id": "b5t",
+                                    "id": "sds",
                                     "children": [
                                         {
                                             "icon": "photo",
@@ -1055,11 +1032,13 @@
                                             },
                                             "starColorOnSelection": {},
                                             "uniqueClass": "element_1f12j",
-                                            "id": "8vq",
+                                            "id": "wu1",
                                             "aspectRatio": true,
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "mobileLineHeight": {}
+                                            "mobileLineHeight": {},
+                                            "mobileAlignSet": true,
+                                            "mobilePaddingSet": true
                                         },
                                         {
                                             "icon": "short_text",
@@ -1094,8 +1073,10 @@
                                             "uniqueClass": "element_ghk8h",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "af4",
-                                            "mobileLineHeight": {}
+                                            "id": "r86",
+                                            "mobileLineHeight": {},
+                                            "mobileFontSizeSet": true,
+                                            "mobileAlignSet": true
                                         },
                                         {
                                             "icon": "short_text",
@@ -1130,8 +1111,11 @@
                                             "uniqueClass": "element_03au6",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "d17",
-                                            "mobileLineHeight": {}
+                                            "id": "2sm",
+                                            "mobileLineHeight": {},
+                                            "mobileFontSizeSet": true,
+                                            "mobileAlignSet": true,
+                                            "mobilePaddingSet": true
                                         },
                                         {
                                             "icon": "short_text",
@@ -1166,8 +1150,11 @@
                                             "uniqueClass": "element_wf8bk",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "zdb",
-                                            "mobileLineHeight": {}
+                                            "id": "0jz",
+                                            "mobileLineHeight": {},
+                                            "mobileFontSizeSet": true,
+                                            "mobileAlignSet": true,
+                                            "mobilePaddingSet": true
                                         },
                                         {
                                             "icon": "short_text",
@@ -1202,8 +1189,10 @@
                                             "uniqueClass": "element_nyyjn",
                                             "columnIndex": 0,
                                             "sectionIndex": 0,
-                                            "id": "xzo",
-                                            "mobileLineHeight": {}
+                                            "id": "6bb",
+                                            "mobileLineHeight": {},
+                                            "mobileFontSizeSet": true,
+                                            "mobilePaddingSet": true
                                         }
                                     ],
                                     "mobilePadding": {},
@@ -1219,18 +1208,19 @@
                             "mobileLineHeight": {},
                             "mobileAlign": {},
                             "isStacking": false,
-                            "uniqueClass": "section_z5rdc"
+                            "uniqueClass": "section_z5rdc",
+                            "mobilePaddingSet": true
                         }
                     ],
                     "attributes": {
-                        "padding-top": "20px",
+                        "padding-top": "0px",
                         "padding-bottom": "20px",
                         "padding-left": "0px",
                         "padding-right": "0px",
                         "css-class": "wrapper_smafo",
                         "background-repeat": "no-repeat"
                     },
-                    "id": "2bo",
+                    "id": "w1g",
                     "starColorOnSelection": {},
                     "mobileLineHeight": {},
                     "mobileAlign": {},
